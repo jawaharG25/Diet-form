@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enhanced Daily Diet Plan</title>
+</head>
+<body>
+
+  <h1 style="color: darkgreen;">Daily Diet Plan</h1>
+
+  <form>
+
+    <fieldset>
+      <legend style="color: navy;">Personal Information</legend>
+      <span style="color: rgb(0, 139, 44);">Name:</span> <input type="text" name="name"><br><br>
+      <span style="color: rgb(35, 0, 139);">Age:</span> <input type="number" name="age"><br><br>
+      <span style="color: rgb(0, 46, 139);">Select Day:</span>
+      <select name="day">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+        <option>Saturday</option>
+        <option>Sunday</option>
+      </select><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: teal;">Meal Choices</legend>
+      <span style="color: olive;">Breakfast:</span>
+      <select name="breakfast">
+        <option>Porridge</option>
+        <option>Fruit Salad</option>
+        <option>Boiled Eggs</option>
+        <option>Upma</option>
+        <option>Smoothie</option>
+      </select><br>
+      Notes: <input type="text" name="breakfast_note"><br><br>
+
+      <span style="color: olive;">Lunch:</span>
+      <select name="lunch">
+        <option>Rice & Dal</option>
+        <option>Chapati & Veg Curry</option>
+        <option>Chicken Bowl</option>
+        <option>Salad Wrap</option>
+        <option>Paneer Curry</option>
+      </select><br>
+      Notes: <input type="text" name="lunch_note"><br><br>
+
+      <span style="color: olive;">Dinner:</span>
+      <select name="dinner">
+        <option>Soup</option>
+        <option>Roti & Veg</option>
+        <option>Light Rice</option>
+        <option>Fruits</option>
+        <option>Grilled Veggies</option>
+      </select><br>
+      Notes: <input type="text" name="dinner_note"><br><br>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: purple;">Diet Preference</legend>
+      <ul style="color: black;">
+        <li><input type="radio" name="diet" value="veg"> <span style="color: green;">Vegetarian</span></li>
+        <li><input type="radio" name="diet" value="nonveg"> <span style="color: brown;">Non-Vegetarian</span></li>
+        <li><input type="radio" name="diet" value="vegan"> <span style="color: orange;">Vegan</span></li>
+      </ul>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: maroon;">Diet Goal</legend>
+      <ul>
+        <li><input type="radio" name="goal" value="loss"> <span style="color: red;">Weight Loss</span></li>
+        <li><input type="radio" name="goal" value="gain"> <span style="color: blue;">Weight Gain</span></li>
+        <li><input type="radio" name="goal" value="maintain"> <span style="color: gray;">Maintain Weight</span></li>
+      </ul>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: darkcyan;">Water Intake Goal</legend>
+      <label for="water" style="color: darkblue;">How much water will you drink today?</label><br>
+      <select name="water" id="water">
+        <option>1 Liter</option>
+        <option>1.5 Liters</option>
+        <option>2 Liters</option>
+        <option>2.5 Liters</option>
+        <option>3+ Liters</option>
+      </select>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: darkgoldenrod;">Exercise Duration</legend>
+      <label for="exercise" style="color: darkslateblue;">Minutes of exercise today:</label><br>
+      <input type="number" id="exercise" name="exercise" min="0" max="300"> minutes
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: darkmagenta;">Sleep Schedule</legend>
+      <span style="color: blueviolet;">Wake-up Time:</span> <input type="time" name="wake_time"><br><br>
+      <span style="color: blueviolet;">Sleep Time:</span> <input type="time" name="sleep_time">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: darkorange;">Snacks (Optional)</legend>
+      <ul>
+        <li><input type="checkbox" name="snack" value="nuts"> <span style="color: saddlebrown;">Nuts</span></li>
+        <li><input type="checkbox" name="snack" value="yogurt"> <span style="color: teal;">Yogurt</span></li>
+        <li><input type="checkbox" name="snack" value="banana"> <span style="color: goldenrod;">Banana</span></li>
+        <li><input type="checkbox" name="snack" value="biscuits"> <span style="color: peru;">Biscuits</span></li>
+      </ul>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend style="color: black;">Notes or Preferences</legend>
+      <textarea name="notes" rows="4" cols="40" placeholder="Mention dislikes, allergies, or any comments..." style="color: darkgreen;"></textarea>
+    </fieldset>
+
+    <br>
+
+    <input type="submit" value="Submit Diet Plan" style="color: white; background-color: green; font-weight: bold; padding: 5px 15px;">
+
+
+
+  </form>
+
+
+</body>
+</html>
+
+
